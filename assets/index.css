@@ -196,3 +196,6 @@ blockquote{margin-top:30px;font-size:clamp(22px,2.2vw,29px);line-height:1.3;font
  #list{gap:34px;margin-top:44px}.lc{flex-direction:column}.lc .th{flex:none;aspect-ratio:2/1;min-height:0}.lc .tt{padding:16px 4px 0}.lc b{font-size:22px}
  .mart{gap:10px 4px}.expl{gap:26px;padding:0 4px}#dr button{grid-template-columns:minmax(0,1fr);padding:20px 2px}#dr i{order:0;padding:0 0 4px}#map{min-height:450px}}
 @media(max-width:480px){.pr{padding:28px 24px 20px}}
+
+/* butoane și panouri cu colțuri drepte, abia teșite */
+#tags span,#cap{border-radius:4px}#rail{border-radius:6px}#rail button,.mart button,.chips span,#mt,.fi{border-radius:3px}.lc{border-radius:10px}.lc .th{border-radius:8px}.ecran{border-radius:12px}#azi i{border-radius:3px}.adr{border-radius:8px}#map{border-radius:10px;clip-path:inset(0 calc(var(--m,0)*16%) round 10px)}

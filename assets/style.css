@@ -109,3 +109,12 @@ header nav{gap:36px}
 @media(max-width:1060px){header nav{gap:0;padding-top:18px;padding-bottom:34px}header nav a,header nav .mo{min-height:66px;font-size:23px;border-color:#ffffff0d}}
 @media(max-width:900px){.ft .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(max-width:560px){.ft .g{grid-template-columns:minmax(0,1fr)}.vin{padding:42px 28px 34px}.hd p{font-size:17.5px}}
+
+/* butoane și panouri cu colțuri drepte, abia teșite */
+:focus-visible{border-radius:3px}.btn{border-radius:4px}header .tel,#menu{border-radius:4px}.glass,.card{border-radius:10px}.vin{border-radius:7px}
+
+/* sună și programare: mai rotunjite; sună e verde */
+.btn[href^="tel:"],.btn[href$="#book"],header .tel{border-radius:16px}
+.btn.f[href^="tel:"]{border-color:#b9f3d0;background:linear-gradient(178deg,#a4efc3,#45c67f 46%,#27a060);color:#03190d;box-shadow:0 1px 0 #effff6 inset,0 -2px 6px #0c5a3266 inset,0 18px 36px -16px #35b874a6}
+header .tel svg{color:#2fb56d}header .tel:hover{background:#45c67f;border-color:#45c67f;color:#03190d}
+@media(max-width:560px){header .tel{border-radius:14px}}
