@@ -2,7 +2,7 @@
 
 Site de prezentare pentru **Urban Service**, Șoseaua Olteniței 180A, Popești-Leordeni.
 
-**Live:** https://urban-auto-bucurestivercelapp.vercel.app/
+**Live:** https://urban-auto-bucuresti.vercel.app/
 
 ![Previzualizare](preview.jpg)
 
